@@ -1,13 +1,49 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.counter {
+  background: #222c3a;
+  border-radius: 20px;
+  padding: 40px 60px;
+  display: inline-block;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.counter-badge {
+  background: #e74c3c;
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin: 0 auto 20px auto;
+}
+
+.counter-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.counter-buttons button {
+  background: #2980d9;
+  border: none;
+  border-radius: 10px;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.counter-buttons button:hover {
+  background: #3498db;
+}
+
+.counter-icon {
+  color: #fff;
+  font-size: 2rem;
 }
